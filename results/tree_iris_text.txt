@@ -1,0 +1,30 @@
+DECISION TREE - IRIS DATASET
+======================================================================
+
+├── 📊 Feature[3] (InfoGain: 1.4168)
+├── = medium → 
+    ├── 📊 Feature[2] (InfoGain: 0.2330)
+    ├── = low → 
+    │   ├── 🎯 CLASS: Iris-versicolor
+    ├── = medium → 
+    │   ├── 🎯 CLASS: Iris-versicolor
+    └── = high → 
+    │   ├── 📊 Feature[0] (InfoGain: 0.2516)
+    │   ├── = medium → 
+    │       ├── 🎯 CLASS: Iris-virginica
+    │   └── = high → 
+    │       ├── 🎯 CLASS: Iris-virginica
+├── = low → 
+    ├── 🎯 CLASS: Iris-setosa
+└── = high → 
+    ├── 📊 Feature[2] (InfoGain: 0.0960)
+    ├── = high → 
+        ├── 🎯 CLASS: Iris-virginica
+    └── = medium → 
+        ├── 📊 Feature[1] (InfoGain: 0.8113)
+        ├── = medium → 
+            ├── 🎯 CLASS: Iris-versicolor
+        └── = low → 
+            ├── 🎯 CLASS: Iris-virginica
+
+======================================================================

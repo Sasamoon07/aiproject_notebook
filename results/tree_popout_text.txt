@@ -1,0 +1,442 @@
+DECISION TREE - POPOUT DATASET
+======================================================================
+
+├── 📊 Feature[42] (InfoGain: 0.0483)
+├── = medium → 
+    ├── 📊 Feature[1] (InfoGain: 0.0228)
+    ├── = low → 
+    │   ├── 📊 Feature[4] (InfoGain: 0.0229)
+    │   ├── = medium → 
+    │   │   ├── 🎯 CLASS: ongoing
+    │   ├── = low → 
+    │   │   ├── 📊 Feature[0] (InfoGain: 0.0174)
+    │   │   ├── = medium → 
+    │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   ├── = low → 
+    │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   └── = high → 
+    │   │   │   ├── 📊 Feature[6] (InfoGain: 0.0608)
+    │   │   │   ├── = low → 
+    │   │   │       ├── 📊 Feature[5] (InfoGain: 0.1972)
+    │   │   │       ├── = high → 
+    │   │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   │       ├── = medium → 
+    │   │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   │       └── = low → 
+    │   │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   │   ├── = medium → 
+    │   │   │       ├── 🎯 CLASS: ongoing
+    │   │   │   └── = high → 
+    │   │   │       ├── 🎯 CLASS: ongoing
+    │   └── = high → 
+    │   │   ├── 📊 Feature[6] (InfoGain: 0.1445)
+    │   │   ├── = high → 
+    │   │       ├── 🎯 CLASS: ongoing
+    │   │   ├── = low → 
+    │   │       ├── 📊 Feature[2] (InfoGain: 0.2044)
+    │   │       ├── = low → 
+    │   │       │   ├── 📊 Feature[11] (InfoGain: 0.4200)
+    │   │       │   ├── = low → 
+    │   │       │   │   ├── 🎯 CLASS: ongoing
+    │   │       │   ├── = medium → 
+    │   │       │   │   ├── 🎯 CLASS: draw
+    │   │       │   └── = high → 
+    │   │       │   │   ├── 🎯 CLASS: ongoing
+    │   │       └── = high → 
+    │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   └── = medium → 
+    │   │       ├── 🎯 CLASS: ongoing
+    ├── = medium → 
+    │   ├── 📊 Feature[8] (InfoGain: 0.0260)
+    │   ├── = medium → 
+    │   │   ├── 🎯 CLASS: ongoing
+    │   ├── = low → 
+    │   │   ├── 📊 Feature[6] (InfoGain: 0.0340)
+    │   │   ├── = medium → 
+    │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   ├── = low → 
+    │   │   │   ├── 📊 Feature[12] (InfoGain: 0.1648)
+    │   │   │   ├── = low → 
+    │   │   │   │   ├── 📊 Feature[2] (InfoGain: 0.0690)
+    │   │   │   │   ├── = high → 
+    │   │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   │   ├── = low → 
+    │   │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   │   └── = medium → 
+    │   │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   ├── = medium → 
+    │   │   │   │   ├── 🎯 CLASS: draw
+    │   │   │   └── = high → 
+    │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   └── = high → 
+    │   │   │   ├── 📊 Feature[4] (InfoGain: 0.0888)
+    │   │   │   ├── = low → 
+    │   │   │       ├── 📊 Feature[0] (InfoGain: 0.1092)
+    │   │   │       ├── = low → 
+    │   │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   │       └── = high → 
+    │   │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   │   ├── = high → 
+    │   │   │       ├── 🎯 CLASS: ongoing
+    │   │   │   └── = medium → 
+    │   │   │       ├── 🎯 CLASS: ongoing
+    │   └── = high → 
+    │   │   ├── 🎯 CLASS: ongoing
+    └── = high → 
+    │   ├── 📊 Feature[4] (InfoGain: 0.0750)
+    │   ├── = medium → 
+    │       ├── 🎯 CLASS: ongoing
+    │   ├── = low → 
+    │       ├── 📊 Feature[8] (InfoGain: 0.1016)
+    │       ├── = low → 
+    │       │   ├── 📊 Feature[0] (InfoGain: 0.1125)
+    │       │   ├── = low → 
+    │       │   │   ├── 📊 Feature[6] (InfoGain: 0.1152)
+    │       │   │   ├── = low → 
+    │       │   │   │   ├── 🎯 CLASS: ongoing
+    │       │   │   ├── = medium → 
+    │       │   │   │   ├── 🎯 CLASS: ongoing
+    │       │   │   └── = high → 
+    │       │   │   │   ├── 🎯 CLASS: ongoing
+    │       │   ├── = medium → 
+    │       │   │   ├── 🎯 CLASS: ongoing
+    │       │   └── = high → 
+    │       │   │   ├── 📊 Feature[2] (InfoGain: 0.9710)
+    │       │   │   ├── = medium → 
+    │       │   │       ├── 🎯 CLASS: ongoing
+    │       │   │   └── = low → 
+    │       │   │       ├── 🎯 CLASS: draw
+    │       ├── = medium → 
+    │       │   ├── 🎯 CLASS: ongoing
+    │       └── = high → 
+    │       │   ├── 📊 Feature[6] (InfoGain: 0.4200)
+    │       │   ├── = low → 
+    │       │       ├── 📊 Feature[5] (InfoGain: 0.9183)
+    │       │       ├── = low → 
+    │       │       │   ├── 🎯 CLASS: ongoing
+    │       │       └── = medium → 
+    │       │       │   ├── 🎯 CLASS: draw
+    │       │   ├── = high → 
+    │       │       ├── 🎯 CLASS: ongoing
+    │       │   └── = medium → 
+    │       │       ├── 🎯 CLASS: draw
+    │   └── = high → 
+    │       ├── 🎯 CLASS: ongoing
+├── = low → 
+    ├── 📊 Feature[5] (InfoGain: 0.0421)
+    ├── = medium → 
+    │   ├── 📊 Feature[4] (InfoGain: 0.0775)
+    │   ├── = low → 
+    │   │   ├── 📊 Feature[3] (InfoGain: 0.0862)
+    │   │   ├── = medium → 
+    │   │   │   ├── 📊 Feature[2] (InfoGain: 0.3060)
+    │   │   │   ├── = medium → 
+    │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   ├── = low → 
+    │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   └── = high → 
+    │   │   │   │   ├── 📊 Feature[0] (InfoGain: 1.0000)
+    │   │   │   │   ├── = low → 
+    │   │   │   │       ├── 🎯 CLASS: win
+    │   │   │   │   └── = medium → 
+    │   │   │   │       ├── 🎯 CLASS: ongoing
+    │   │   ├── = low → 
+    │   │   │   ├── 📊 Feature[12] (InfoGain: 0.0603)
+    │   │   │   ├── = low → 
+    │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   ├── = high → 
+    │   │   │   │   ├── 📊 Feature[0] (InfoGain: 0.3219)
+    │   │   │   │   ├── = high → 
+    │   │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   │   ├── = low → 
+    │   │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   │   └── = medium → 
+    │   │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   │   └── = medium → 
+    │   │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   └── = high → 
+    │   │   │   ├── 📊 Feature[1] (InfoGain: 0.8113)
+    │   │   │   ├── = low → 
+    │   │   │       ├── 🎯 CLASS: ongoing
+    │   │   │   └── = high → 
+    │   │   │       ├── 📊 Feature[0] (InfoGain: 1.0000)
+    │   │   │       ├── = low → 
+    │   │   │           ├── 🎯 CLASS: win
+    │   │   │       └── = high → 
+    │   │   │           ├── 🎯 CLASS: draw
+    │   ├── = high → 
+    │   │   ├── 📊 Feature[0] (InfoGain: 0.6840)
+    │   │   ├── = medium → 
+    │   │   │   ├── 🎯 CLASS: win
+    │   │   ├── = low → 
+    │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   └── = high → 
+    │   │   │   ├── 🎯 CLASS: ongoing
+    │   └── = medium → 
+    │   │   ├── 📊 Feature[8] (InfoGain: 0.2698)
+    │   │   ├── = low → 
+    │   │       ├── 📊 Feature[6] (InfoGain: 0.2783)
+    │   │       ├── = low → 
+    │   │       │   ├── 📊 Feature[7] (InfoGain: 0.6500)
+    │   │       │   ├── = low → 
+    │   │       │   │   ├── 🎯 CLASS: ongoing
+    │   │       │   └── = high → 
+    │   │       │   │   ├── 🎯 CLASS: win
+    │   │       ├── = high → 
+    │   │       │   ├── 🎯 CLASS: ongoing
+    │   │       └── = medium → 
+    │   │       │   ├── 📊 Feature[0] (InfoGain: 0.9183)
+    │   │       │   ├── = low → 
+    │   │       │       ├── 🎯 CLASS: win
+    │   │       │   ├── = high → 
+    │   │       │       ├── 🎯 CLASS: ongoing
+    │   │       │   └── = medium → 
+    │   │       │       ├── 🎯 CLASS: win
+    │   │   ├── = medium → 
+    │   │       ├── 🎯 CLASS: win
+    │   │   └── = high → 
+    │   │       ├── 🎯 CLASS: ongoing
+    ├── = low → 
+    │   ├── 📊 Feature[13] (InfoGain: 0.0269)
+    │   ├── = high → 
+    │   │   ├── 🎯 CLASS: ongoing
+    │   ├── = low → 
+    │   │   ├── 📊 Feature[0] (InfoGain: 0.0142)
+    │   │   ├── = medium → 
+    │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   ├── = low → 
+    │   │   │   ├── 🎯 CLASS: ongoing
+    │   │   └── = high → 
+    │   │   │   ├── 📊 Feature[1] (InfoGain: 0.0612)
+    │   │   │   ├── = low → 
+    │   │   │       ├── 📊 Feature[6] (InfoGain: 0.1022)
+    │   │   │       ├── = medium → 
+    │   │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   │       ├── = low → 
+    │   │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   │       └── = high → 
+    │   │   │       │   ├── 🎯 CLASS: ongoing
+    │   │   │   ├── = medium → 
+    │   │   │       ├── 🎯 CLASS: ongoing
+    │   │   │   └── = high → 
+    │   │   │       ├── 🎯 CLASS: ongoing
+    │   └── = medium → 
+    │   │   ├── 📊 Feature[2] (InfoGain: 0.2567)
+    │   │   ├── = medium → 
+    │   │       ├── 📊 Feature[35] (InfoGain: 0.6500)
+    │   │       ├── = low → 
+    │   │       │   ├── 🎯 CLASS: ongoing
+    │   │       └── = medium → 
+    │   │       │   ├── 🎯 CLASS: win
+    │   │   ├── = low → 
+    │   │       ├── 🎯 CLASS: ongoing
+    │   │   └── = high → 
+    │   │       ├── 🎯 CLASS: win
+    └── = high → 
+    │   ├── 📊 Feature[2] (InfoGain: 0.1096)
+    │   ├── = low → 
+    │       ├── 📊 Feature[3] (InfoGain: 0.1214)
+    │       ├── = low → 
+    │       │   ├── 📊 Feature[8] (InfoGain: 0.1654)
+    │       │   ├── = low → 
+    │       │   │   ├── 🎯 CLASS: ongoing
+    │       │   ├── = high → 
+    │       │   │   ├── 🎯 CLASS: ongoing
+    │       │   └── = medium → 
+    │       │   │   ├── 🎯 CLASS: win
+    │       ├── = medium → 
+    │       │   ├── 📊 Feature[0] (InfoGain: 0.3219)
+    │       │   ├── = low → 
+    │       │   │   ├── 🎯 CLASS: ongoing
+    │       │   └── = medium → 
+    │       │   │   ├── 📊 Feature[4] (InfoGain: 1.0000)
+    │       │   │   ├── = high → 
+    │       │   │       ├── 🎯 CLASS: ongoing
+    │       │   │   └── = low → 
+    │       │   │       ├── 🎯 CLASS: win
+    │       └── = high → 
+    │       │   ├── 🎯 CLASS: win
+    │   ├── = high → 
+    │       ├── 📊 Feature[4] (InfoGain: 0.2724)
+    │       ├── = medium → 
+    │       │   ├── 📊 Feature[1] (InfoGain: 1.0000)
+    │       │   ├── = high → 
+    │       │   │   ├── 🎯 CLASS: win
+    │       │   └── = low → 
+    │       │   │   ├── 🎯 CLASS: ongoing
+    │       ├── = low → 
+    │       │   ├── 📊 Feature[1] (InfoGain: 0.3113)
+    │       │   ├── = low → 
+    │       │   │   ├── 🎯 CLASS: ongoing
+    │       │   └── = high → 
+    │       │   │   ├── 📊 Feature[3] (InfoGain: 0.3113)
+    │       │   │   ├── = low → 
+    │       │   │       ├── 🎯 CLASS: ongoing
+    │       │   │   └── = high → 
+    │       │   │       ├── 🎯 CLASS: win
+    │       └── = high → 
+    │       │   ├── 🎯 CLASS: win
+    │   └── = medium → 
+    │       ├── 🎯 CLASS: ongoing
+└── = high → 
+    ├── 📊 Feature[6] (InfoGain: 0.0339)
+    ├── = high → 
+        ├── 📊 Feature[4] (InfoGain: 0.0702)
+        ├── = medium → 
+        │   ├── 🎯 CLASS: ongoing
+        ├── = high → 
+        │   ├── 🎯 CLASS: ongoing
+        └── = low → 
+        │   ├── 📊 Feature[13] (InfoGain: 0.0676)
+        │   ├── = medium → 
+        │       ├── 🎯 CLASS: ongoing
+        │   ├── = low → 
+        │       ├── 📊 Feature[2] (InfoGain: 0.0848)
+        │       ├── = low → 
+        │       │   ├── 📊 Feature[0] (InfoGain: 0.1945)
+        │       │   ├── = low → 
+        │       │   │   ├── 🎯 CLASS: ongoing
+        │       │   ├── = medium → 
+        │       │   │   ├── 🎯 CLASS: ongoing
+        │       │   └── = high → 
+        │       │   │   ├── 🎯 CLASS: draw
+        │       ├── = medium → 
+        │       │   ├── 🎯 CLASS: ongoing
+        │       └── = high → 
+        │       │   ├── 📊 Feature[1] (InfoGain: 0.3219)
+        │       │   ├── = low → 
+        │       │       ├── 🎯 CLASS: draw
+        │       │   └── = medium → 
+        │       │       ├── 🎯 CLASS: ongoing
+        │   └── = high → 
+        │       ├── 📊 Feature[5] (InfoGain: 0.1285)
+        │       ├── = medium → 
+        │           ├── 📊 Feature[2] (InfoGain: 0.3113)
+        │           ├── = high → 
+        │           │   ├── 🎯 CLASS: ongoing
+        │           ├── = low → 
+        │           │   ├── 🎯 CLASS: draw
+        │           └── = medium → 
+        │           │   ├── 🎯 CLASS: ongoing
+        │       ├── = low → 
+        │           ├── 🎯 CLASS: ongoing
+        │       └── = high → 
+        │           ├── 📊 Feature[0] (InfoGain: 0.9183)
+        │           ├── = medium → 
+        │               ├── 🎯 CLASS: ongoing
+        │           └── = low → 
+        │               ├── 🎯 CLASS: draw
+    ├── = low → 
+        ├── 📊 Feature[0] (InfoGain: 0.0710)
+        ├── = medium → 
+        │   ├── 📊 Feature[14] (InfoGain: 0.1007)
+        │   ├── = high → 
+        │   │   ├── 🎯 CLASS: ongoing
+        │   ├── = low → 
+        │   │   ├── 📊 Feature[3] (InfoGain: 0.1104)
+        │   │   ├── = high → 
+        │   │   │   ├── 📊 Feature[2] (InfoGain: 0.1710)
+        │   │   │   ├── = low → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   │   └── = high → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   ├── = low → 
+        │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   └── = medium → 
+        │   │   │   ├── 🎯 CLASS: ongoing
+        │   └── = medium → 
+        │   │   ├── 📊 Feature[3] (InfoGain: 1.0000)
+        │   │   ├── = low → 
+        │   │       ├── 🎯 CLASS: draw
+        │   │   └── = medium → 
+        │   │       ├── 🎯 CLASS: ongoing
+        ├── = low → 
+        │   ├── 📊 Feature[1] (InfoGain: 0.1224)
+        │   ├── = medium → 
+        │   │   ├── 📊 Feature[15] (InfoGain: 0.0810)
+        │   │   ├── = medium → 
+        │   │   │   ├── 📊 Feature[2] (InfoGain: 1.0000)
+        │   │   │   ├── = medium → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   │   └── = high → 
+        │   │   │   │   ├── 🎯 CLASS: draw
+        │   │   ├── = low → 
+        │   │   │   ├── 📊 Feature[9] (InfoGain: 0.0937)
+        │   │   │   ├── = low → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   │   └── = high → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   └── = high → 
+        │   │   │   ├── 🎯 CLASS: ongoing
+        │   ├── = low → 
+        │   │   ├── 📊 Feature[5] (InfoGain: 0.1616)
+        │   │   ├── = medium → 
+        │   │   │   ├── 📊 Feature[2] (InfoGain: 0.3958)
+        │   │   │   ├── = medium → 
+        │   │   │   │   ├── 🎯 CLASS: draw
+        │   │   │   ├── = high → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   │   └── = low → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   ├── = high → 
+        │   │   │   ├── 📊 Feature[2] (InfoGain: 0.9183)
+        │   │   │   ├── = medium → 
+        │   │   │   │   ├── 🎯 CLASS: draw
+        │   │   │   ├── = high → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   │   └── = low → 
+        │   │   │   │   ├── 🎯 CLASS: ongoing
+        │   │   └── = low → 
+        │   │   │   ├── 📊 Feature[2] (InfoGain: 0.3309)
+        │   │   │   ├── = medium → 
+        │   │   │       ├── 🎯 CLASS: ongoing
+        │   │   │   ├── = high → 
+        │   │   │       ├── 🎯 CLASS: draw
+        │   │   │   └── = low → 
+        │   │   │       ├── 🎯 CLASS: draw
+        │   └── = high → 
+        │   │   ├── 🎯 CLASS: ongoing
+        └── = high → 
+        │   ├── 📊 Feature[2] (InfoGain: 0.2374)
+        │   ├── = low → 
+        │       ├── 🎯 CLASS: ongoing
+        │   ├── = high → 
+        │       ├── 🎯 CLASS: ongoing
+        │   └── = medium → 
+        │       ├── 📊 Feature[1] (InfoGain: 1.0000)
+        │       ├── = low → 
+        │           ├── 🎯 CLASS: ongoing
+        │       └── = medium → 
+        │           ├── 🎯 CLASS: draw
+    └── = medium → 
+        ├── 📊 Feature[1] (InfoGain: 0.0577)
+        ├── = low → 
+            ├── 📊 Feature[0] (InfoGain: 0.0664)
+            ├── = low → 
+            │   ├── 📊 Feature[4] (InfoGain: 0.0910)
+            │   ├── = low → 
+            │   │   ├── 📊 Feature[13] (InfoGain: 0.1539)
+            │   │   ├── = low → 
+            │   │   │   ├── 🎯 CLASS: ongoing
+            │   │   ├── = high → 
+            │   │   │   ├── 🎯 CLASS: ongoing
+            │   │   └── = medium → 
+            │   │   │   ├── 🎯 CLASS: ongoing
+            │   ├── = high → 
+            │   │   ├── 🎯 CLASS: ongoing
+            │   └── = medium → 
+            │   │   ├── 📊 Feature[3] (InfoGain: 0.9183)
+            │   │   ├── = low → 
+            │   │       ├── 🎯 CLASS: draw
+            │   │   └── = high → 
+            │   │       ├── 🎯 CLASS: ongoing
+            ├── = medium → 
+            │   ├── 🎯 CLASS: ongoing
+            └── = high → 
+            │   ├── 🎯 CLASS: ongoing
+        ├── = high → 
+            ├── 🎯 CLASS: ongoing
+        └── = medium → 
+            ├── 🎯 CLASS: ongoing
+
+======================================================================
